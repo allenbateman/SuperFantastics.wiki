@@ -32,15 +32,15 @@
 
 *Area 3 - Slammin' Sea* 
 
-<img src="https://user-images.githubusercontent.com/57528826/110207543-704fe880-7e84-11eb-8274-aec3b894b928.png" width=50% height = 50%>
+<img src="https://user-images.githubusercontent.com/57528826/110210211-e0fd0200-7e90-11eb-8b3d-de8b01ad4ffb.png" width=50% height = 50%>
 
 *Area 4 - Crakin' Castle* 
 
-<img src="https://user-images.githubusercontent.com/57528826/110207543-704fe880-7e84-11eb-8274-aec3b894b928.png" width=50% height = 50%>
+<img src="https://user-images.githubusercontent.com/57528826/110210231-f8d48600-7e90-11eb-88af-6ceeba94b1b2.png" width=50% height = 50%>
 
 *Area 5 - Thrashin' Tundra* 
 
-<img src="https://user-images.githubusercontent.com/57528826/110207543-704fe880-7e84-11eb-8274-aec3b894b928.png" width=50% height = 50%>
+<img src="https://user-images.githubusercontent.com/57528826/110210238-02f68480-7e91-11eb-9917-0bfccb90a8b0.png" width=50% height = 50%>
 
 *Final Area Intro* 
 
@@ -48,28 +48,68 @@
 
 *Final Area* 
 
-<img src="https://user-images.githubusercontent.com/57528826/110207543-704fe880-7e84-11eb-8274-aec3b894b928.png" width=50% height = 50%>
+<img src="https://user-images.githubusercontent.com/57528826/110210275-2d484200-7e91-11eb-9eb3-699c2e5ea89f.png" width=50% height = 50%>
 
 *Final Boss (Part 1 Intro)*
 
-<img src="https://user-images.githubusercontent.com/57528826/110207543-704fe880-7e84-11eb-8274-aec3b894b928.png" width=50% height = 50%>
+<img src="https://user-images.githubusercontent.com/57528826/110210290-42bd6c00-7e91-11eb-97b0-6aa733d30f34.png" width=50% height = 50%>
 
 *Final Boss (Part 1)*
 
-<img src="https://user-images.githubusercontent.com/57528826/110207543-704fe880-7e84-11eb-8274-aec3b894b928.png" width=50% height = 50%>
+<img src="https://user-images.githubusercontent.com/57528826/110210309-5963c300-7e91-11eb-9fe9-0b5d15a65bc6.png" width=50% height = 50%>
 
 *Final Boss (Part 2 Intro)*
 
-<img src="https://user-images.githubusercontent.com/57528826/110207543-704fe880-7e84-11eb-8274-aec3b894b928.png" width=50% height = 50%>
+<img src="https://user-images.githubusercontent.com/57528826/110210328-697ba280-7e91-11eb-94f7-e6b780aff510.png" width=50% height = 50%>
 
 *Final Boss (Part 2)* 
 
-<img src="https://user-images.githubusercontent.com/57528826/110207543-704fe880-7e84-11eb-8274-aec3b894b928.png" width=50% height = 50%>
+<img src="https://user-images.githubusercontent.com/57528826/110210337-74363780-7e91-11eb-8700-5dc89d347c78.png" width=50% height = 50%>
 
 *Final Boss (Part 3 Intro)*
 
-<img src="https://user-images.githubusercontent.com/57528826/110207543-704fe880-7e84-11eb-8274-aec3b894b928.png" width=50% height = 50%>
+<img src="https://user-images.githubusercontent.com/57528826/110210341-7e583600-7e91-11eb-9bd2-265eef8ba8aa.png" width=50% height = 50%>
 
 *Final Boss  (Part 3)*
 
-<img src="https://user-images.githubusercontent.com/57528826/110207543-704fe880-7e84-11eb-8274-aec3b894b928.png" width=50% height = 50%>
+<img src="https://user-images.githubusercontent.com/57528826/110210352-8b752500-7e91-11eb-97aa-979cea6dbecb.png" width=50% height = 50%>
+
+*Game Clear*
+
+<img src="https://user-images.githubusercontent.com/57528826/110210428-faeb1480-7e91-11eb-8670-04b2a8c201ac.png" width=50% height = 50%>
+
+*Player Death*
+
+<img src="https://user-images.githubusercontent.com/57528826/110210352-8b752500-7e91-11eb-97aa-979cea6dbecb.png" width=50% height = 50%>
+
+*Staff Roll*
+
+<img src="https://user-images.githubusercontent.com/57528826/110210432-fe7e9b80-7e91-11eb-8ed3-5a6ae42f3480.png" width=50% height = 50%>
+
+*Game Over*
+
+<img src="https://user-images.githubusercontent.com/57528826/110210429-fcb4d800-7e91-11eb-8c53-d287d00935ae.png" width=50% height = 50%>
+
+*Battle Configuration*
+
+<img src="https://user-images.githubusercontent.com/57528826/110210460-1bb36a00-7e92-11eb-95e3-71b41896283d.png" width=50% height = 50%>
+
+*Battle Start*
+
+<img src="https://user-images.githubusercontent.com/57528826/110210473-25d56880-7e92-11eb-848a-d316011bd998.png" width=50% height = 50%>
+
+*Battle Theme*
+
+<img src="https://user-images.githubusercontent.com/57528826/110210470-23730e80-7e92-11eb-9faa-a37f134ba190.png" width=50% height = 50%>
+
+*Battle Win*
+
+<img src="https://user-images.githubusercontent.com/57528826/110210478-2c63e000-7e92-11eb-97cc-b084f0fe1b3c.png" width=50% height = 50%>
+
+*Battle Draw*
+
+<img src="https://user-images.githubusercontent.com/57528826/110210352-8b752500-7e91-11eb-97aa-979cea6dbecb.png" width=50% height = 50%>
+
+*Battle Victory*
+
+<img src="https://user-images.githubusercontent.com/57528826/110210475-279f2c00-7e92-11eb-9dbd-839c01785069.png" width=50% height = 50%>
