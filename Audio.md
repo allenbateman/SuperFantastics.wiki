@@ -51,7 +51,7 @@ Also we added each sound effect named according when its palyed (ex BombExplosio
 
 *Final Area Intro* 
 
-<img src="https://user-images.githubusercontent.com/57528826/110207543-704fe880-7e84-11eb-8274-aec3b894b928.png" width=50% height = 50%>
+<img src="https://user-images.githubusercontent.com/57528826/110218208-a5762e00-7eb8-11eb-9b1f-2705c5ca750a.PNG" width=50% height = 50%>
 
 *Final Area* 
 
