@@ -24,7 +24,7 @@ The technical analysis will be based on the Sega Genesis
 
 **CPU:** The main processor is a 16/32-bit Motorola 68000 with a clock rate around 7.6 MHz.
 
-![](https://www.autoitscript.com/site/wp-content/uploads/2019/03/mc68000_640x314.jpg)
+![](http://www.cpu-world.com/CPUs/68000/S_Motorola-XC68000L%20%28SN807%29.jpg)
 _Image of the Motorola 68000 processor_
 
 **GPU:** SEGA 315-5313 VDP, also known as the Yamaha YM7101, it had a quite powerful DMA (Direct Memory Access) unit that was able to handle operations faster than its competitors such as the Nintendo SNES.
@@ -38,9 +38,6 @@ Also talking about the screen, the console could display 512 different colors (1
 _Color Palette of the SEGA Genesis_
 
 **FPS:** The games on the Genesis mainly ran at 60 fps and so did the Mega Bomberman. Only a few games were able to run at more FPS but it wasn't the case for Mega Bomberman.
-
-
-
 
 # 1.4. History of the game
 Mega Bomberman has its origins in Bomberman ‘94, a game developed by Hudson Soft and released in Japan the 10th of December of 1993 for the Japanese version of PC_Engine called TurboGrafx-16 and exclusively in Japan.
