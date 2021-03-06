@@ -2,6 +2,7 @@ In this page you will find all the links where we find out information about the
 
 ### Mega Bomberman
 https://es.wikipedia.org/wiki/Mega_Bomberman
+
 https://bomberman.fandom.com/wiki/Bomberman_%2794
 
 ### Mega Drive/Genesis Hardware
