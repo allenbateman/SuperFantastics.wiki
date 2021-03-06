@@ -116,3 +116,14 @@ Also we added each sound effect named according when its palyed (ex BombExplosio
 *Battle Victory*
 
 <img src="https://user-images.githubusercontent.com/57528826/110210475-279f2c00-7e92-11eb-9dbd-839c01785069.png" width=50% height = 50%>
+
+
+## Sound FX
+
+<audio src="audio.mp3" controls preload></audio>
+
+<audio src="audio.mp3" controls preload></audio>
+
+<audio src="audio.mp3" controls preload></audio>
+
+<audio src="audio.mp3" controls preload></audio>
