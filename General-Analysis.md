@@ -1,9 +1,9 @@
 ## 1.1. Genre
 Mega Bomberman is a two-dymensional action and maze game featured with a solo campaign (with its own story and lore) and with a multiplayer arena mode to play with friends.
 
-In the singleplayer mode yo take the role as the main character of the game, all along the gameplay you will be equipped with a bomb, this will be your main weapon and you will be able to break obstacles and kill enemies that will try to stop you from completing the mission.
+In the single-player mode you take the role of Bomberman, the main character of the game. All along the gameplay you will be equipped with a bomb, this will be your main weapon and you will be able to break obstacles and kill enemies that try to stop you from completing the mission.
 
-In multiplayer mode there is a kind of a battle roayle game structure, where the last man standing wins. The objective is to use the bomb to kill the enemies which, in this case, will be other players.
+In multiplayer mode there is a kind of a battle royale game structure, where the last one standing wins. The objective is to use the bomb to kill the enemies which, in this case, will be other players.
 
 ![](https://cdn.discordapp.com/attachments/811523291524497409/817731092089405490/hqdefault.png)
 _Screenshot of the multiplayer mode in Mega Bomberman_
