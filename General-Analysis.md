@@ -35,7 +35,7 @@ _Image of the Motorola 68000 processor_
 Also talking about the screen, the console could display 512 different colors (1536 if we include shading and highlighting) and it could handle between 61 and 64 simultaneously. More precisely, if we analyse the tiles individually, they could contain up to 16 different colors each.
 
 ![](https://pbs.twimg.com/media/DblO2_PXkAAJKxE.jpg)
-_Color Palette of the SEGA Genesis_
+_Color palette of the SEGA Genesis_
 
 **FPS:** The games on the Genesis mainly ran at 60 fps and so did the Mega Bomberman. Only a few games were able to run at more FPS but it wasn't the case for Mega Bomberman.
 
@@ -45,11 +45,16 @@ Mega Bomberman has its origins in Bomberman ‘94, a game developed by Hudson So
 ![](https://cdn.discordapp.com/attachments/811523046925271070/817726804692828190/Sin_titulo-2.jpg)
 _Physical copy of the Japanese version of the game (1993)_
 
-Some time later, on the 11th of October of 1994, it was released in the USA and Europe for the SEGA Mega Drive and Genesis respectively, this time under the name of Mega Bomberman. This new version had some differences, such as fewer options in multi-player, and some different music.
+Some time later, on the 11th of October of 1994, it was released in the USA and Europe for the SEGA Mega Drive and Genesis respectively, this time under the name of Mega Bomberman. This new version had some differences, such as fewer options in multi-player, and some different music and will be the one we replicate in this project.
+
+Mega Bomberman itself, nowadays has been remastered to different consoles from future generations, like the Wii or the Wii U. The version for the Wii was launched the 2nd of December of 2006 in Japan, the 23rd of March of 1009 in North America and the 10th of July forthe rest of the World.
+
+The Wii U version was launched the 19th of November of 2014 in japan and the 2nd of February of 2017 to the rest of the World.
+
+Besides that, there has also been a Mobile Phone vesrion of the game launched only in Japan in 2008 and a Play Station version launched the 15th of July of 2009 in Japan and the 2nd of June of 2011 in North America.
 
 ### Developers and distributors
 Originally, the game was developed by Hudson Soft and Westone, designed by Shinichi Nakamoto and the soundtrack was composed by Jun Chikuma. About the distribution of the game, it depended on the platform in which the game was being distributed: Hudson Soft was in charge of the distribution for the TurboGrafx-16 version and Sega was responsible for the Mega Drive and Genesis version. Later on, the last version remastered for the Wii U was distributed by Konami.
-# ````````````ENCARA FALTA INFOOOOOOOOOO````````````
 
 # 1.5. Actual Market Positioning
-The game has been 
+The game has been on the market since 1993
