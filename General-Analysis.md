@@ -1,7 +1,31 @@
-## 1.1. Genre and market positioning
-Mega Bomberman is a two-dymensional action and maze game.
-You, as the player and main character, wil have a bomb as the main weapon along the game. With this you will be able to break obstacles and kill enemies that will try to stop you from completing the mission.
+## 1.1. Genre
+Mega Bomberman is a two-dymensional action and maze game featured with a solo campaign (with its own story and lore) and with a multiplayer arena mode to play with friends.
 
+In the singleplayer mode yo take the role as the main character of the game, all along the gameplay you will be equipped with a bomb, this will be your main weapon and you will be able to break obstacles and kill enemies that will try to stop you from completing the mission.
+
+In multiplayer mode there is a kind of a battle roayle game structure, where the last man standing wins. The objective is to use the bomb to kill the enemies which, in this case, will be other players.
+
+![](https://cdn.discordapp.com/attachments/811523291524497409/817731092089405490/hqdefault.png)
+_Screenshot of the multiplayer mode in Mega Bomberman_
 
 ## Similar Games
 It has a very characteristic mechanic so it can only be compared with the older games of the franchise such as Atomic Punk, Bomberman, Bomberman II, Bomber Man World or Bomberman ‘93.
+
+
+## Technical Profile
+
+
+
+
+## History of the game
+Mega Bomberman has its origins in Bomberman ‘94, a game developed by Hudson Soft and released in Japan the 10th of December of 1993 for the Japanese version of PC_Engine called TurboGrafx-16 and exclusively in Japan.
+
+![](https://cdn.discordapp.com/attachments/811523046925271070/817726804692828190/Sin_titulo-2.jpg)
+_Physical copy of the Japanese version of the game (1993)_
+
+
+
+
+
+## 1.2. Actual Market Positioning
+The game has been 
