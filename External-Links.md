@@ -3,7 +3,10 @@ In this page you will find all the links where we find out information of the ga
 
 ### Mega Bomberman
 https://es.wikipedia.org/wiki/Mega_Bomberman
+
 ### Mega Drive Hardware
+https://segaretro.org/Sega_Mega_Drive/Hardware_comparison
+https://es.wikipedia.org/wiki/Mega_Drive
 
 ### Sprites
 www.spriters-resource.com/genesis_32x_scd/megabombermangame/
@@ -11,6 +14,7 @@ https://spritedatabase.net/game/134
 
 ### Audio FX
 https://www.sounds-resource.com/turbografx_16/bomberman94/sound/36016/
+
 ### Soundtracks
 https://downloads.khinsider.com/game-soundtracks/album/mega-bomberman-sega-genesis 
 
