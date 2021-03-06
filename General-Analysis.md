@@ -8,16 +8,16 @@ In multiplayer mode there is a kind of a battle royale game structure, where the
 ![](https://cdn.discordapp.com/attachments/811523291524497409/817731092089405490/hqdefault.png)
 _Screenshot of the multiplayer mode in Mega Bomberman_
 
-## Similar Games
-It has a very characteristic mechanic so it can only be compared with the older games of the franchise such as Atomic Punk, Bomberman, Bomberman II, Bomber Man World or Bomberman ‘93.
+## 1.2. Similar Games
+This game contains a very characteristic mechanic so the comparison with other games is very difficult, in fact, it can only be compared with the older games of the franchise such as Atomic Punk, Bomberman, Bomberman II, Bomber Man World or Bomberman
 
 
-## Technical Profile
+## 1.3. Technical Profile
 
 
 
 
-## History of the game
+## 1.4. History of the game
 Mega Bomberman has its origins in Bomberman ‘94, a game developed by Hudson Soft and released in Japan the 10th of December of 1993 for the Japanese version of PC_Engine called TurboGrafx-16 and exclusively in Japan.
 
 ![](https://cdn.discordapp.com/attachments/811523046925271070/817726804692828190/Sin_titulo-2.jpg)
@@ -27,5 +27,5 @@ _Physical copy of the Japanese version of the game (1993)_
 
 
 
-## 1.2. Actual Market Positioning
+## 1.5. Actual Market Positioning
 The game has been 
