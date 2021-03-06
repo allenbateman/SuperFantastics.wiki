@@ -1,6 +1,6 @@
 ## Index
 [Home](https://github.com/allenbateman/SuperFantastics/wiki)<br>
-[General Analysis](https://github.com/allenbateman/SuperFantastics/wiki/General-Analysis)<br>
+[General Analysis](https://github.com/allenbateman/SuperFantastics/wiki/1.-General-Analysis)<br>
 [Art](https://github.com/allenbateman/SuperFantastics/wiki/Art)<br>
 [Audio](https://github.com/allenbateman/SuperFantastics/wiki/Audio)<br>
 [Design](https://github.com/allenbateman/SuperFantastics/wiki/Design)<br>
