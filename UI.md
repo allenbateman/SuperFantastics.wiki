@@ -1,11 +1,10 @@
-Game workflow
+# Game workflow
 - Start & Main Menu
 - In Game Screens
 - Back to the Main Menu
 - Level/Game Completed
 
-# HUD Analysis
-
+HUD Analysis
 
 UI Navigation Map
 
