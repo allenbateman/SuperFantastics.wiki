@@ -22,3 +22,4 @@ Art/Design: **Laura Isidro** - [lau-rgb](https://github.com/lau-rgb)
 Management: **Marc Alcázar** - [marcspoon07](https://github.com/marcspoon07)
 
 ## Index
+[General Analysis](https://github.com/allenbateman/SuperFantastics/wiki/General-Analysis)
