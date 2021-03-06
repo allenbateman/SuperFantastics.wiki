@@ -1,4 +1,3 @@
-## External Links
 In this page you will find all the links where we find out information about the game and references to the game resources for the development.
 
 ### Mega Bomberman
