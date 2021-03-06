@@ -1,4 +1,4 @@
-## Navigation bar
+## Index
 [Home](https://github.com/allenbateman/SuperFantastics/wiki)<br>
 [General Analysis](https://github.com/allenbateman/SuperFantastics/wiki/General-Analysis)<br>
 [Art](https://github.com/allenbateman/SuperFantastics/wiki/Art)<br>
