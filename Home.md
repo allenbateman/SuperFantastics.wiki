@@ -9,7 +9,7 @@ In this game you take the role of the main character of the story, "Bomberman". 
 
 _Screenshot of the first Mega Bomberman Scene (Main Menu)_
 
-<img src="https://cdn.discordapp.com/attachments/811523046925271070/817708407112597544/Sin_titulo-1.jpg" width=35% height = 35%>
+<img src="https://cdn.discordapp.com/attachments/811523046925271070/817708407112597544/Sin_titulo-1.jpg" width=35% height = 40%>
 
 _Screenshot of the first Mega Bomberman Level (First Level)_
 
