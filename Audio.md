@@ -1,5 +1,5 @@
-## Audio
+# Audio
 
-#Soundtracks
+## Soundtracks
 
 *Opening Theme*
