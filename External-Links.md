@@ -9,6 +9,8 @@ https://segaretro.org/Sega_Mega_Drive/Hardware_comparison
 
 https://es.wikipedia.org/wiki/Mega_Drive
 
+https://segaretro.org/Sega_Mega_Drive/Technical_specifications
+
 ### Sprites
 www.spriters-resource.com/genesis_32x_scd/megabombermangame/
 
