@@ -13,6 +13,10 @@ Also we added each sound effect named according when its palyed (ex BombExplosio
 
 <img src="https://user-images.githubusercontent.com/57528826/110209636-c83f1d00-7e8d-11eb-938d-4ec72db2fc74.png" width=50% height = 50%>
 
+*Password Entry*
+
+<img src="https://user-images.githubusercontent.com/57528826/110217558-ee2be800-7eb4-11eb-9f3e-fa574efccb12.PNG" width=50% height = 50%>
+
 *Area Select*
 
 <img src="https://user-images.githubusercontent.com/57528826/110209732-50bdbd80-7e8e-11eb-8fa6-041a9c43b4a8.png" width=50% height = 50%>
