@@ -4,7 +4,7 @@ In this page you will find all the links where we find out information about the
 ### Mega Bomberman
 https://es.wikipedia.org/wiki/Mega_Bomberman
 
-### Mega Drive Hardware
+### Mega Drive/Genesis Hardware
 https://segaretro.org/Sega_Mega_Drive/Hardware_comparison
 
 https://es.wikipedia.org/wiki/Mega_Drive
