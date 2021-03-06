@@ -1,4 +1,4 @@
-[Home](https://github.com/allenbateman/SuperFantastics/wiki) 
+[Home](https://github.com/allenbateman/SuperFantastics/wiki)<br>
 [General Analysis](https://github.com/allenbateman/SuperFantastics/wiki/General-Analysis)
 [Art](https://github.com/allenbateman/SuperFantastics/wiki/Art)
 [Audio](https://github.com/allenbateman/SuperFantastics/wiki/Audio)
