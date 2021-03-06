@@ -3,6 +3,7 @@
 ## Soundtracks
 
 *Opening Theme*
+
 <img src="https://user-images.githubusercontent.com/57528826/110207543-704fe880-7e84-11eb-8274-aec3b894b928.png" width=50% height = 50%>
 
 *Title Theme*
