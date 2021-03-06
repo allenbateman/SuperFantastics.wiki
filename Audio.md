@@ -87,7 +87,7 @@ Also we added each sound effect named according when its palyed (ex BombExplosio
 
 *Player Death*
 
-<img src="https://user-images.githubusercontent.com/57528826/110210352-8b752500-7e91-11eb-97aa-979cea6dbecb.png" width=50% height = 50%>
+<img src="https://user-images.githubusercontent.com/57528826/110218146-53350d00-7eb8-11eb-8700-93d661a2353b.PNG" width=50% height = 50%>
 
 *Staff Roll*
 
@@ -112,10 +112,6 @@ Also we added each sound effect named according when its palyed (ex BombExplosio
 *Battle Win*
 
 <img src="https://user-images.githubusercontent.com/57528826/110210478-2c63e000-7e92-11eb-97cc-b084f0fe1b3c.png" width=50% height = 50%>
-
-*Battle Draw*
-
-<img src="https://user-images.githubusercontent.com/57528826/110210352-8b752500-7e91-11eb-97aa-979cea6dbecb.png" width=50% height = 50%>
 
 *Battle Victory*
 
