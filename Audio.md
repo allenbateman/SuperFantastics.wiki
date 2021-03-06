@@ -3,6 +3,7 @@
 ## Soundtracks
 
 *Opening Theme*
+
 *Title Theme*
 *Area Select*
 *Stage Select*
