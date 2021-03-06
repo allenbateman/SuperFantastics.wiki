@@ -6,6 +6,7 @@ https://es.wikipedia.org/wiki/Mega_Bomberman
 
 ### Mega Drive Hardware
 https://segaretro.org/Sega_Mega_Drive/Hardware_comparison
+
 https://es.wikipedia.org/wiki/Mega_Drive
 
 ### Sprites
