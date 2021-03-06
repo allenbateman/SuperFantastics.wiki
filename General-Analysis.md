@@ -1,4 +1,4 @@
-## 1.1. Genre
+# 1.1. Genre
 Mega Bomberman is a two-dymensional action and maze game featured with a solo campaign (with its own story and lore) and with a multiplayer arena mode to play with friends.
 
 In single-player mode you take the role of Bomberman, the main character of the game. All along the gameplay you will be equipped with a bomb, this will be your main weapon and you will be able to break obstacles and kill enemies that try to stop you from completing the mission.
@@ -8,7 +8,7 @@ In multiplayer mode there is a kind of a battle royale game structure, where the
 ![](https://cdn.discordapp.com/attachments/811523291524497409/817731092089405490/hqdefault.png)
 _Screenshot of the multiplayer mode in Mega Bomberman (1993)_
 
-## 1.2. Similar Games
+# 1.2. Similar Games
 This game contains a very characteristic mechanic so the comparison with other games is very difficult, in fact, it can only be compared with the older games of the franchise such as Atomic Punk, Bomberman, Super Bomberman II, Bomber Man World or Bomberman '93.
 
 ![](https://www.retrogames.cz/grafika/konzole/NES-Bomberman.gif)
@@ -17,12 +17,32 @@ _Screenshot of Bomberman (1985)_
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/1/1a/Bomberman_II_%28Dynablaster%29_gameplay.png/220px-Bomberman_II_%28Dynablaster%29_gameplay.png)
 _Screenshot of Bomberman II (1991)_
 
-## 1.3. Technical Profile
+# 1.3. Technical Profile
+Although Bomberman '94 was first released for the TurboGrafx-16 in 1993, Mega Bomberman was a version of that game for the Sega Mega Drive and Genesis.
+
+The technical analysis will be based on the Sega Genesis
+
+**CPU:** The main processor is a 16/32-bit Motorola 68000 with a clock rate around 7.6 MHz.
+
+![](https://www.autoitscript.com/site/wp-content/uploads/2019/03/mc68000_640x314.jpg)
+_Image of the Motorola 68000 processor_
+
+**GPU:** SEGA 315-5313 VDP, also known as the Yamaha YM7101, it had a quite powerful DMA (Direct Memory Access) unit that was able to handle operations faster than its competitors such as the Nintendo SNES.
+
+**RAM:** it featured a 64 Kb Main RAM, a 64 Kb Video RAM and an 8 Kb Sound RAM, that resulted in a 136 Kb system RAM. The first models didn’t have a ROM but late models contained a 2 Kb Booting ROM that showed the text "Produced by or under license from Sega Enterprises Ltd.".
+
+**Resolution:** The SEGA Genesis was capable of handling three different resolutions, 320 x 224, 256 x 224 and 320 x 240 (not many games were able to adapt to this last resolution span). But if we focus on Mega Bomberman, we can see it was played at 256 X 224 px resolution.
+Also talking about the screen, the console could display 512 different colors (1536 if we include shading and highlighting) and it could handle between 61 and 64 simultaneously. More precisely, if we analyse the tiles individually, they could contain up to 16 different colors each.
+
+![](https://pbs.twimg.com/media/DblO2_PXkAAJKxE.jpg)
+_Color Palette of the SEGA Genesis_
+
+**FPS:** The games on the Genesis mainly ran at 60 fps and so did the Mega Bomberman. Only a few games were able to run at more FPS but it wasn't the case for Mega Bomberman.
 
 
 
 
-## 1.4. History of the game
+# 1.4. History of the game
 Mega Bomberman has its origins in Bomberman ‘94, a game developed by Hudson Soft and released in Japan the 10th of December of 1993 for the Japanese version of PC_Engine called TurboGrafx-16 and exclusively in Japan.
 
 ![](https://cdn.discordapp.com/attachments/811523046925271070/817726804692828190/Sin_titulo-2.jpg)
@@ -34,5 +54,5 @@ Some time later, on the 11th of October of 1994, it was released in the USA and 
 Originally, the game was developed by Hudson Soft and Westone, designed by Shinichi Nakamoto and the soundtrack was composed by Jun Chikuma. About the distribution of the game, it depended on the platform in which the game was being distributed: Hudson Soft was in charge of the distribution for the TurboGrafx-16 version and Sega was responsible for the Mega Drive and Genesis version. Later on, the last version remastered for the Wii U was distributed by Konami.
 # ````````````ENCARA FALTA INFOOOOOOOOOO````````````
 
-## 1.5. Actual Market Positioning
+# 1.5. Actual Market Positioning
 The game has been 
