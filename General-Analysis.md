@@ -57,4 +57,4 @@ Besides that, there has also been a Mobile Phone vesrion of the game launched on
 Originally, the game was developed by Hudson Soft and Westone, designed by Shinichi Nakamoto and the soundtrack was composed by Jun Chikuma. About the distribution of the game, it depended on the platform in which the game was being distributed: Hudson Soft was in charge of the distribution for the TurboGrafx-16 version and Sega was responsible for the Mega Drive and Genesis version. Later on, the last version remastered for the Wii U was distributed by Konami.
 
 # 1.5. Actual Market Positioning
-The game has been on the market since 1993
+The game has been on the market since 1993 and has been consistently appearing in several consoles alog the years. It has even been playable in the computer since 2017, where a version playable in Windows 8.1 was launched.
