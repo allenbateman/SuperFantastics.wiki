@@ -1,5 +1,8 @@
 # Audio
 
+In this page we added a screenshot where each Soundtrack is played in the game.
+Also we added each sound effect named according when its palyed (ex BombExplosion.wav)
+
 ## Soundtracks
 
 *Opening Theme*
