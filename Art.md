@@ -19,8 +19,8 @@
 
 ## Power ups
 
-| Name | Sprite |
-|:---:|:---:|
+![power ups](https://user-images.githubusercontent.com/64155460/110245683-9482f680-7f64-11eb-9b38-cb8b345a763d.png)
+
 
 ## Structures
 
