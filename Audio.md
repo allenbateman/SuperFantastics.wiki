@@ -82,11 +82,11 @@ click [here](https://github.com/allenbateman/SuperFantastics/tree/main/MegaBombe
 
 
 
-### 1-X????
+### Jammin' Jungle
 
-- [Monkey Crashes Against Wall](https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/SFX/1-X/63%20-%20(1st%20boss)%20monkey%20crashes%20against%20a%20wall.wav)
+- [Saru Crashes Against Wall](https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/SFX/1-X/63%20-%20(1st%20boss)%20monkey%20crashes%20against%20a%20wall.wav)
 
-- [Bannana Dies / Monkey Dies](https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/SFX/1-X/94%20-%20(1st%20Boss)%20Banana%20dies%20_%20monkey%20dies.wav)
+- [Bananacher Dies / Saru Dies](https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/SFX/1-X/94%20-%20(1st%20Boss)%20Banana%20dies%20_%20monkey%20dies.wav)
 
 
 
