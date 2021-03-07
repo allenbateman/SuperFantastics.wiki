@@ -9,6 +9,8 @@ Also we added each sound effect named according when its palyed (ex BombExplosio
 
 - [SFX](#sfx)
 
+  -[Menu](#menu)
+
   -[Commmon](#common)
 
    
