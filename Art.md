@@ -3,8 +3,11 @@
 # Sprites
 
 ## Bomberman
-![bomberman](https://user-images.githubusercontent.com/64155460/110241825-3d285a80-7f53-11eb-9bdd-dc306ff46c50.png)
+![fire](https://user-images.githubusercontent.com/64155460/110248711-d024bd00-7f72-11eb-8131-41b2852b0cfc.png)
 ![bomb](https://user-images.githubusercontent.com/64155460/110241910-ac9e4a00-7f53-11eb-8d05-e7287a728e68.png)
+
+![bomberman](https://user-images.githubusercontent.com/64155460/110241825-3d285a80-7f53-11eb-9bdd-dc306ff46c50.png)
+
 ## Enemies
 
 | Name | Sprite sheet|
@@ -16,15 +19,19 @@
 |Snail|![snail](https://user-images.githubusercontent.com/64155460/110240888-42cf7180-7f4e-11eb-909d-fad04c9e38f9.png)|
 
 ## Items
-
-## Power ups
-
+![unnamed](https://user-images.githubusercontent.com/64155460/110249792-2f390080-7f78-11eb-8f25-0d6cc463c390.png)
 ![power ups](https://user-images.githubusercontent.com/64155460/110245683-9482f680-7f64-11eb-9b38-cb8b345a763d.png)
 
 
 ## Structures
+![Bridge](https://user-images.githubusercontent.com/64155460/110246780-46bcbd00-7f69-11eb-88e6-77d2d358f58e.png)
+![machine](https://user-images.githubusercontent.com/64155460/110246842-8388b400-7f69-11eb-9bae-d2389c16d414.png)
+![pice](https://user-images.githubusercontent.com/64155460/110247993-33145500-7f6f-11eb-8eba-7022e7712f24.png)
 
 ## Boss
+
+![Monkey](https://user-images.githubusercontent.com/64155460/110249853-92c32e00-7f78-11eb-853e-c76261cd363d.png)
+![Banana](https://user-images.githubusercontent.com/64155460/110249851-90f96a80-7f78-11eb-9f06-7a0f5c4086ba.png)
 
 # Level art
 
