@@ -30,7 +30,7 @@
 
 The game inspires a mood of sci-fi environment with a friendly character. This is accentuated by the fact that the technique for the whole game is pixel-art. The environments in the game take the player to different parts of Bomber Planet, making the player feel inside a jungle or a tundra environment. Since the scenery changes along the game, it gives a sense of progression to the player. Also, there are different enemies according to the level and they are designed to make sense inside the place they’ll be found at. This part will go on to explain the general mood and details of every world inside the game:
 
-Jammin' Jungle:
+## Jammin' Jungle
 
 This place is a dense forest said to be the responsible to control the air quality all around Bomber Planet. In the game, artists made use of borders made out of ubiquitous trees, with a deep brown background resembling wet land. Props used to give character to these stages are natural elements one would usually find in a forest biome: orange and yellow flowers, used as soft blocks (destroyable obstacles) and rocks used as hard blocks (non-destroyable obstacles). Additionally, the whole world tends to look dim-lit, which makes sense since a dense forest would usually lean towards a dark environment.
 
@@ -44,7 +44,7 @@ The enemies we can find all around this jungle fit really well with the sense of
 
 ![](https://cdn.discordapp.com/attachments/811523046925271070/817898105399148554/1_Saru_and_Bananacher.PNG)
 
-Vexin’ Volcano:
+## Vexin’ Volcano
 
 We now explore a volcanic area that is also used as a mine. Deadly eruptions are constant and enemies are no less threatening. To achieve this sense of unfriendliness and a very heated environment, artists made use of warm colors, such as red, orange and yellow. The borders of the map are covered in orange stone, with props being of a golden color, so we can feel it is a mine. Darkness is also an important factor in an underground environment, so the floor is a dark-brown color. Fire and magma props and effects are ubiquitous and we can also find rails and carts as a way of adding to the feeling that we are in a mine.
 
@@ -54,7 +54,7 @@ As enemies for this area, we find Bobo (a wheel surrounded by flames), Bird (a r
 
 ![](https://cdn.discordapp.com/attachments/811523046925271070/817898104199184384/Pyramid_GanG.PNG)
 
-Slammin’ Sea:
+## Slammin’ Sea
 
 In this case, we’re surrounded by water in a deep ocean, an underwater kingdom. The whole screen has a wavy filter that helps with the illusion of it being affected by underwater currents and the scenery is filled with algae/corals as props for hard blocks, as well as soda cans acting as soft blocks. The borders for this area are dark blue rocks, simulating the lack of sunlight that a submarine environment is known to have. 
 
@@ -66,7 +66,7 @@ As enemies we find a variety of fish such as Crab, Kuragedaru (an electric jelly
 
 ![](https://cdn.discordapp.com/attachments/811523046925271070/817898098117836820/Grub_Ross.PNG)
 
-Crankin’ Castle:
+## Crankin’ Castle
 
 The Crankin’ Castle is found high in the mountains, it is full of malevolent creatures that come out at night. The general scene is not particularly dark, but it’s been provided with mossy rocks as hard blocks, wooden barrels as soft blocks, deteriorated green tiles as background and rustic wooden walls and large barrels as map borders. On the latter, one can find lurking bats, looking at whatever is happening on the scene.
 
@@ -76,7 +76,7 @@ Enemies here are Bat, Hop Robot (green jumping robots with two legs), Wheel Robo
 
 ![](https://cdn.discordapp.com/attachments/811523046925271070/817898100551057418/Komori_Count.PNG)
 
-Thrashin’ Tundra:
+## Thrashin’ Tundra
 
 This is a snowy frozen land. Its area is covered by white blocks of ice or snow that act as soft blocks and snowmen that act as hard blocks. The whole scene is covered in snow and ice, so the most predominant colors are cold-toned ones, such as blue and white, which do a good job at recreating a really cold environment. The background is blue-ish grey, recreating an icy surface, and the borders are mountains covered by snow and penguins, watching the scene.
 
@@ -86,7 +86,7 @@ Enemies found here are mainly creatures which follow the color palette of the tu
 
 ![](https://cdn.discordapp.com/attachments/811523046925271070/817898105978486844/5_Queen_Oyobee.PNG)
 
-Final Area:
+## Final Area
 
 Finally, we arrive at the Final Area, Bagura’s lair. This is an artificial comet, a space facility where ubiquitous robots patrol the area. These stages are filled by wooden boxes as soft blocks, metallic gears as hard blocks, khaki-coloured steam traps and metal fences and security doors as map borders, together with a wooden khaki background.
 
