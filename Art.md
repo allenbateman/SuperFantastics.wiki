@@ -1,5 +1,12 @@
 # Mood analysis
 
+This place is a dense forest said to be the responsible to control the air quality all around Bomber Planet. In the game, artists made use of borders made out of ubiquitous trees, with a deep brown background resembling wet land. Props used to give character to these stages are natural elements one would usually find in a forest biome: orange and yellow flowers, used as soft blocks (destroyable obstacles) and rocks used as hard blocks (non-destroyable obstacles). Additionally, the whole world tends to look dim-lit, which makes sense since a dense forest would usually lean towards a dark environment.
+
+A river with a small bridge to cross it can also be found during the second stage of the Jammin’ Jungle. This adds to the feeling of a tamed natural environment and helps to increase the general quality of the art by adding a contrast in color.
+
+The enemies we can find all around this jungle fit really well with the sense of immersion. These sprites are inspired by animals, only contrasted by robots that make sense in the context of the game. We can find foes such as Pokapoka (a rabbit), Mouse (a big mouse), Snail and Mover (a robot that resembles a rock flower or a mushroom). Additionally, Bomberman will also face Saru and Bananacher, the final bosses for this world, Saru being a Monkey and Bananacher a big banana robot that is controlled by Saru. These are meant to be a touch of comedy for the game and their sprites and animation fit well in the scenery, it being a jungle/forest environment.
+
+
 # Sprites
 
 ## Bomberman
