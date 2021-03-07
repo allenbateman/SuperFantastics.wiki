@@ -21,5 +21,9 @@
 | Name | Sprite |
 |:---:|:---:|
 
+## Buildings
+
+## Boss
+
 # Level art
 
