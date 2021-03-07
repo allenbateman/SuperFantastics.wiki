@@ -31,7 +31,28 @@
 ## Boss
 
 ![Monkey](https://user-images.githubusercontent.com/64155460/110249853-92c32e00-7f78-11eb-853e-c76261cd363d.png)
+
 ![Banana](https://user-images.githubusercontent.com/64155460/110249851-90f96a80-7f78-11eb-9f06-7a0f5c4086ba.png)
 
 # Level art
 
+## Stage 1 level 1
+
+![Mega_Bomberman (22)](https://user-images.githubusercontent.com/64155460/110250491-c3589700-7f7b-11eb-9516-ef3e09182151.png)
+
+## Stage 1 level 2
+
+![Mega_Bomberman (24)](https://user-images.githubusercontent.com/64155460/110250497-cbb0d200-7f7b-11eb-9ae1-dd78c78a1a41.png)
+![Mega_Bomberman (27)](https://user-images.githubusercontent.com/64155460/110250500-cfdcef80-7f7b-11eb-8016-d9814b95be98.png)
+![Mega_Bomberman (31)](https://user-images.githubusercontent.com/64155460/110250507-d4a1a380-7f7b-11eb-86d4-0daace078835.png)
+
+## Stage 1 level 3
+
+![Mega_Bomberman (35)](https://user-images.githubusercontent.com/64155460/110250512-d9feee00-7f7b-11eb-8691-e8bd7a200fe2.png)
+![Mega_Bomberman (37)](https://user-images.githubusercontent.com/64155460/110250513-dcf9de80-7f7b-11eb-8a84-d142be5ec213.png)
+![Mega_Bomberman (38)](https://user-images.githubusercontent.com/64155460/110250518-df5c3880-7f7b-11eb-9c4c-4a656e6eb285.png)
+
+## Stage 1 Boss
+
+![Mega_Bomberman (39)](https://user-images.githubusercontent.com/64155460/110250519-e1be9280-7f7b-11eb-9fad-502c9d416919.png)
+![Mega_Bomberman (40)](https://user-images.githubusercontent.com/64155460/110250520-e2efbf80-7f7b-11eb-8246-8b6245540f92.png)
