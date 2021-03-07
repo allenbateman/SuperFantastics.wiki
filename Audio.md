@@ -5,6 +5,8 @@ Also we added each sound effect named according when its palyed (ex BombExplosio
 
 ## Soundtracks
 
+click [here](https://github.com/allenbateman/SuperFantastics/tree/main/MegaBomberman/MegaBomberman/Resources/Audio/Soundtracks) to see the full soundtrack folder
+
 | Music | Screen When Played |
 | :---: | :---: |
 |[Opening Theme](https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/Soundtracks/01%20-%20Opening%20Theme.mp3)|<img src="https://user-images.githubusercontent.com/57528826/110207543-704fe880-7e84-11eb-8274-aec3b894b928.png" width="350"  height="300">|
