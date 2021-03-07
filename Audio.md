@@ -7,22 +7,13 @@ Also we added each sound effect named according when its palyed (ex BombExplosio
 
 | Music | Screen When Played |
 | :---: | :---: |
-|[Opening Theme](https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/Soundtracks/01%20-%20Opening%20Theme.mp3) |                                                                                                                             <img src="https://user-images.githubusercontent.com/57528826/110207543-704fe880-7e84-11eb-8274-aec3b894b928.png" width="350"  height="300"> |
-|[Title Theme](https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/Soundtracks/02%20-%20Title%20Theme.mp3) |                                                                                                                               
-<img src="https://user-images.githubusercontent.com/57528826/110209636-c83f1d00-7e8d-11eb-938d-4ec72db2fc74.png" width="350"  height="300"> |
-|[Password Entry]                
-(https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/Soundtracks/03%20-%20Password%20Entry.mp3)|    
-<img src="https://user-images.githubusercontent.com/57528826/110217558-ee2be800-7eb4-11eb-9f3e-fa574efccb12.PNG" width="350"  height="300"> |
-|[Area Select]                   
-(https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/Soundtracks/04%20-%20Area%20Select.mp3) |      <img src="https://user-images.githubusercontent.com/57528826/110209732-50bdbd80-7e8e-11eb-8fa6-041a9c43b4a8.png" width="350"  height="300">|
-|[Stage Select]                  
-(https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/Soundtracks/05%20-%20Stage%20Select.mp3)|      
-<img src="https://user-images.githubusercontent.com/57528826/110209756-6df28c00-7e8e-11eb-828b-d128e98fc47f.png" width="350"  height="300">|
-|[Area 1 - Jammin' Jungle]       (https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/Soundtracks/06%20-%20Area%201%20-%20Jammin'%20Jungle.mp3)|                                                                                                                             
-<img src="https://user-images.githubusercontent.com/57528826/110209792-9e3a2a80-7e8e-11eb-8b4e-62ae59b3505a.png" width="350"  height="300">|
-|[Stage Clear]                   
-(https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/Soundtracks/07%20-%20Stage%20Clear.mp3)|       
-<img src="https://user-images.githubusercontent.com/57528826/110209800-b14cfa80-7e8e-11eb-8cd2-b29a7ddc7b33.png" width="350"  height="300">|
+|[Opening Theme](https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/Soundtracks/01%20-%20Opening%20Theme.mp3)|<img src="https://user-images.githubusercontent.com/57528826/110207543-704fe880-7e84-11eb-8274-aec3b894b928.png" width="350"  height="300">|
+|[Title Theme](https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/Soundtracks/02%20-%20Title%20Theme.mp3)|<img src="https://user-images.githubusercontent.com/57528826/110209636-c83f1d00-7e8d-11eb-938d-4ec72db2fc74.png" width="350"  height="300"> |
+|[Password Entry](https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/Soundtracks/03%20-%20Password%20Entry.mp3)|<img src="https://user-images.githubusercontent.com/57528826/110217558-ee2be800-7eb4-11eb-9f3e-fa574efccb12.PNG" width="350"  height="300"> |
+|[Area Select](https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/Soundtracks/04%20-%20Area%20Select.mp3) |<img src="https://user-images.githubusercontent.com/57528826/110209732-50bdbd80-7e8e-11eb-8fa6-041a9c43b4a8.png" width="350"  height="300">|
+|[Stage Select](https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/Soundtracks/05%20-%20Stage%20Select.mp3)|<img src="https://user-images.githubusercontent.com/57528826/110209756-6df28c00-7e8e-11eb-828b-d128e98fc47f.png" width="350"  height="300">|
+|[Area 1 - Jammin' Jungle](https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/Soundtracks/06%20-%20Area%201%20-%20Jammin'%20Jungle.mp3)|<img src="https://user-images.githubusercontent.com/57528826/110209792-9e3a2a80-7e8e-11eb-8b4e-62ae59b3505a.png" width="350"  height="300">|
+|[Stage Clear](https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/Soundtracks/07%20-%20Stage%20Clear.mp3)|<img src="https://user-images.githubusercontent.com/57528826/110209800-b14cfa80-7e8e-11eb-8cd2-b29a7ddc7b33.png" width="350"  height="300">|
 |||
 |||
 |||
