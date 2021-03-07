@@ -68,7 +68,7 @@ click [here](https://github.com/allenbateman/SuperFantastics/tree/main/MegaBombe
 
 - [Louie Is Born](https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/SFX/Common/29%20-%20Kangaroo%20is%20born.wav)
 
-- [Boxes Falling Before Boss Combat] (https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/SFX/Common/71%20-%20Boxes%20falling%20before%20boss%20combats.wav)
+- [Boxes Falling Before Boss Combat](https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/SFX/Common/71%20-%20Boxes%20falling%20before%20boss%20combats.wav)
 
 - [Stars Effect When A Piece Is Gathered](https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/SFX/Common/85%20-%20Stars%20effect%20when%20a%20piece%20is%20gathered.wav)
 
