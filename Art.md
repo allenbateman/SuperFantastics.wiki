@@ -4,8 +4,6 @@
 
 ## Bomberman
 
-## Louie
-
 ## Enemies
 
 | Name | Sprite sheet|
@@ -15,6 +13,8 @@
 |Mouse|![sdfjaskldf](https://user-images.githubusercontent.com/64155460/110240889-43680800-7f4e-11eb-9923-37164ad467af.png)|
 |Flower|![flower death](https://user-images.githubusercontent.com/64155460/110240563-def87900-7f4c-11eb-846b-084d3dc4d755.png)|
 |Snail|![snail](https://user-images.githubusercontent.com/64155460/110240888-42cf7180-7f4e-11eb-909d-fad04c9e38f9.png)|
+
+## Items
 
 ## Power ups
 
