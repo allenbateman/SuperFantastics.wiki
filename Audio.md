@@ -38,7 +38,7 @@ click [here](https://github.com/allenbateman/SuperFantastics/tree/main/MegaBombe
 |[Battle Win](https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/Soundtracks/29%20-%20Battle%20Win.mp3)|<img src="https://user-images.githubusercontent.com/57528826/110210478-2c63e000-7e92-11eb-97cc-b084f0fe1b3c.png" width="350"  height="300">|
 |[Battle Victory](https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/Soundtracks/31%20-%20Battle%20Victory.mp3)|<img src="https://user-images.githubusercontent.com/57528826/110210475-279f2c00-7e92-11eb-9dbd-839c01785069.png" width="350"  height="300">|
 
-## Sound SFX
+## SFX
 
 ### SFX Folder
 
