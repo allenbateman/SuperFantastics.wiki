@@ -7,6 +7,10 @@ Also we added each sound effect named according when its palyed (ex BombExplosio
 
 - [Soundtracks](#soundtracks)
 
+- [SFX](#sfx)
+
+  -[Commmon](#common)
+
    
 
 
