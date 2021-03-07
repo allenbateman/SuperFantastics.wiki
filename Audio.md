@@ -5,7 +5,7 @@ Also we added each sound effect named according when its palyed (ex BombExplosio
 
 [[Soundtracks|Soundtrack]]
 
-## <a href ="Soundtrack"> Soundtracks /a>
+##  Soundtracks
 
 click [here](https://github.com/allenbateman/SuperFantastics/tree/main/MegaBomberman/MegaBomberman/Resources/Audio/Soundtracks) to see the full soundtrack folder
 
