@@ -64,9 +64,9 @@ click [here](https://github.com/allenbateman/SuperFantastics/tree/main/MegaBombe
 
 ### Menu
 
--[Menu Option Switch](https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/SFX/Menu/1%20-%20Menu%20option%20switch.wav)
+- [Menu Option Switch](https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/SFX/Menu/1%20-%20Menu%20option%20switch.wav)
 
--[Option Selection](https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/SFX/Menu/2%20-%20Option%20selection.wav)
+- [Option Selection](https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/SFX/Menu/2%20-%20Option%20selection.wav)
 
 ### Common
 
