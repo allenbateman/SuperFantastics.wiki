@@ -38,6 +38,45 @@ click [here](https://github.com/allenbateman/SuperFantastics/tree/main/MegaBombe
 |[Battle Win](https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/Soundtracks/29%20-%20Battle%20Win.mp3)|<img src="https://user-images.githubusercontent.com/57528826/110210478-2c63e000-7e92-11eb-97cc-b084f0fe1b3c.png" width="350"  height="300">|
 |[Battle Victory](https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/Soundtracks/31%20-%20Battle%20Victory.mp3)|<img src="https://user-images.githubusercontent.com/57528826/110210475-279f2c00-7e92-11eb-9dbd-839c01785069.png" width="350"  height="300">|
 
-## Sound FX
+## Sound SFX
+
+### SFX Folder
+
+[SFX Folder](https://github.com/allenbateman/SuperFantastics/tree/main/MegaBomberman/MegaBomberman/Resources/Audio/SFX)
+
+### Menu
+
+-[Menu Option Switch](https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/SFX/Menu/1%20-%20Menu%20option%20switch.wav)
+
+-[Option Selection](https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/SFX/Menu/2%20-%20Option%20selection.wav)
+
+### Common
+
+-[Level Won](https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/SFX/Common/15%20-%20Level%20won.wav)
+
+-[Bomberman Steps On End Level](https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/SFX/Common/16%20-%20Bomberman_s%20steps%20after%20finished%20level.wav)
+
+-[Bomb Is Placed](https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/SFX/Common/17%20-%20Bomb%20is%20placed.wav)
+
+-[Bomb Explosion](https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/SFX/Common/18%20-%20Bomb%20explosion.wav)
+
+-[Upgrade Acquired](https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/SFX/Common/21%20-%20Upgrade%20acquired.wav)
+
+-[Bomberman Jump] (https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/SFX/Common/25%20-%20Bomberman%20jump.wav)
+
+-[Louie After Gadering A Piece](https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/SFX/Common/28%20-%20Kangaroo%20after%20gathering%20a%20piece.wav)
+
+-[Louie Is Born](https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/SFX/Common/29%20-%20Kangaroo%20is%20born.wav)
+
+-[Boxes Falling Before Boss Combat](https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/SFX/Common/71%20-%20Boxes%20falling%20before%20boss%20combats.wav)
+
+-[Stars Effect When A Piece Is Gathered](https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/SFX/Common/85%20-%20Stars%20effect%20when%20a%20piece%20is%20gathered.wav)
+
+### Game Intro
+
+
+
+### Area 1
+
 
 
