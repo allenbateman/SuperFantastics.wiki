@@ -1,13 +1,14 @@
 # Mood analysis
 
 # Sprites
+
 ## Bomberman
 
 ## Louie
 
 ## Enemies
 
-| Name | Sprite sheet
+| Name | Sprite sheet|
 |:---:|:---:|
 |Pokapoka|![bunny](https://user-images.githubusercontent.com/64155460/110240397-03a02100-7f4c-11eb-9946-ec8070a822d9.png)|
 |Core Mecha Walker (Mover)|![enemy](https://user-images.githubusercontent.com/64155460/110241200-d2c1eb00-7f4f-11eb-9230-fd23d4e9158a.png)|
@@ -16,6 +17,9 @@
 |Snail|![snail](https://user-images.githubusercontent.com/64155460/110240888-42cf7180-7f4e-11eb-909d-fad04c9e38f9.png)|
 
 ## Power ups
+
+| Name | Sprite |
+|:---:|:---:|
 
 # Level art
 
