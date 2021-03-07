@@ -13,6 +13,10 @@ Also we added each sound effect named according when its palyed (ex BombExplosio
 
   -[Commmon](#common)
 
+  -[Game Intro](#game-intro)
+
+  -[Jammin' Jungle](#jammin'-jungle)
+
    
 
 
