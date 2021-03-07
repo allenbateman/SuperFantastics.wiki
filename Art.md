@@ -38,21 +38,29 @@
 
 ## Stage 1 level 1
 
-![Mega_Bomberman (22)](https://user-images.githubusercontent.com/64155460/110250491-c3589700-7f7b-11eb-9516-ef3e09182151.png)
+<img src="https://user-images.githubusercontent.com/64155460/110250491-c3589700-7f7b-11eb-9516-ef3e09182151.png" width=30% height = 30%>
+
+This level has the same width and height as the screen. The rocks are distributed in a symetrical way
 
 ## Stage 1 level 2
 
-![Mega_Bomberman (24)](https://user-images.githubusercontent.com/64155460/110250497-cbb0d200-7f7b-11eb-9ae1-dd78c78a1a41.png)
-![Mega_Bomberman (27)](https://user-images.githubusercontent.com/64155460/110250500-cfdcef80-7f7b-11eb-8016-d9814b95be98.png)
-![Mega_Bomberman (31)](https://user-images.githubusercontent.com/64155460/110250507-d4a1a380-7f7b-11eb-86d4-0daace078835.png)
+<img src="https://user-images.githubusercontent.com/64155460/110250497-cbb0d200-7f7b-11eb-9ae1-dd78c78a1a41.png" width=30% height = 30%>
+<img src="https://user-images.githubusercontent.com/64155460/110250500-cfdcef80-7f7b-11eb-8016-d9814b95be98.png" width=30% height = 30%>
+<img src="https://user-images.githubusercontent.com/64155460/110250507-d4a1a380-7f7b-11eb-86d4-0daace078835.png" width=30% height = 30%>
+
+In this one ther is horizontal scroll. There are two parts of the level and are separated by a bridge
 
 ## Stage 1 level 3
 
-![Mega_Bomberman (35)](https://user-images.githubusercontent.com/64155460/110250512-d9feee00-7f7b-11eb-8691-e8bd7a200fe2.png)
-![Mega_Bomberman (37)](https://user-images.githubusercontent.com/64155460/110250513-dcf9de80-7f7b-11eb-8a84-d142be5ec213.png)
-![Mega_Bomberman (38)](https://user-images.githubusercontent.com/64155460/110250518-df5c3880-7f7b-11eb-9c4c-4a656e6eb285.png)
+<img src="https://user-images.githubusercontent.com/64155460/110250512-d9feee00-7f7b-11eb-8691-e8bd7a200fe2.png" width=30% height = 30%>
+<img src="https://user-images.githubusercontent.com/64155460/110250513-dcf9de80-7f7b-11eb-8a84-d142be5ec213.png" width=30% height = 30%>
+<img src="https://user-images.githubusercontent.com/64155460/110250518-df5c3880-7f7b-11eb-9c4c-4a656e6eb285.png" width=30% height = 30%>
+
+Level 3 doesn't have scroll but is subdivided by two parts. Once you get all the pices of the machine a dor is open so you can access to the other side. The other side is divided by a bridge as level 2
 
 ## Stage 1 Boss
 
-![Mega_Bomberman (39)](https://user-images.githubusercontent.com/64155460/110250519-e1be9280-7f7b-11eb-9fad-502c9d416919.png)
-![Mega_Bomberman (40)](https://user-images.githubusercontent.com/64155460/110250520-e2efbf80-7f7b-11eb-8246-8b6245540f92.png)
+<img src="https://user-images.githubusercontent.com/64155460/110250519-e1be9280-7f7b-11eb-9fad-502c9d416919.png" width=30% height = 30%>
+<img src="https://user-images.githubusercontent.com/64155460/110250520-e2efbf80-7f7b-11eb-8246-8b6245540f92.png" width=30% height = 30%>
+
+After passing the level 3 you arrive to the level selection and many blocks fall from the sky creating the boss level. The blocks are distributed like level 1. But this time there aren't any destructible object. There are only the boss and a monkey
