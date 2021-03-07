@@ -15,7 +15,7 @@ Also we added each sound effect named according when its palyed (ex BombExplosio
 
   -[Game Intro](#game-intro)
 
-  -[Jammin' Jungle](#jammin'-jungle)
+  -[Jammin' Jungle](#jammin-jungle)
 
    
 
