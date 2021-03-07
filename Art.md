@@ -28,6 +28,10 @@
 
 # Mood analysis
 
+The game inspires a mood of sci-fi environment with a friendly character. This is accentuated by the fact that the technique for the whole game is pixel-art. The environments in the game take the player to different parts of Bomber Planet, making the player feel inside a jungle or a tundra environment. Since the scenery changes along the game, it gives a sense of progression to the player. Also, there are different enemies according to the level and they are designed to make sense inside the place they’ll be found at. This part will go on to explain the general mood and details of every world inside the game:
+
+Jammin' Jungle:
+
 This place is a dense forest said to be the responsible to control the air quality all around Bomber Planet. In the game, artists made use of borders made out of ubiquitous trees, with a deep brown background resembling wet land. Props used to give character to these stages are natural elements one would usually find in a forest biome: orange and yellow flowers, used as soft blocks (destroyable obstacles) and rocks used as hard blocks (non-destroyable obstacles). Additionally, the whole world tends to look dim-lit, which makes sense since a dense forest would usually lean towards a dark environment.
 
 <img src="https://user-images.githubusercontent.com/64155460/110250859-f1d77180-7f7d-11eb-991c-c8ce6e0731f5.png" width=30% height = 30%>
@@ -37,6 +41,57 @@ A river with a small bridge to cross it can also be found during the second stag
 <img src="https://user-images.githubusercontent.com/64155460/110250864-f6038f00-7f7d-11eb-99ae-d8dac2438afa.png" width=30% height = 30%>
 
 The enemies we can find all around this jungle fit really well with the sense of immersion. These sprites are inspired by animals, only contrasted by robots that make sense in the context of the game. We can find foes such as Pokapoka (a rabbit), Mouse (a big mouse), Snail and Mover (a robot that resembles a rock flower or a mushroom). Additionally, Bomberman will also face Saru and Bananacher, the final bosses for this world, Saru being a Monkey and Bananacher a big banana robot that is controlled by Saru. These are meant to be a touch of comedy for the game and their sprites and animation fit well in the scenery, it being a jungle/forest environment.
+
+Vexin’ Volcano:
+
+We now explore a volcanic area that is also used as a mine. Deadly eruptions are constant and enemies are no less threatening. To achieve this sense of unfriendliness and a very heated environment, artists made use of warm colors, such as red, orange and yellow. The borders of the map are covered in orange stone, with props being of a golden color, so we can feel it is a mine. Darkness is also an important factor in an underground environment, so the floor is a dark-brown color. Fire and magma props and effects are ubiquitous and we can also find rails and carts as a way of adding to the feeling that we are in a mine. 
+As enemies for this area, we find Bobo (a wheel surrounded by flames), Bird (a red eagle), Fireball (a magma ball), Furama (a robot that attacks with a flamethrower) and Rockun (a rock that is sometimes dormant, in disguise). Each of these make sense in a hostile environment, surrounded by flames and rocks. They all follow a warm color palette featuring reds, yellows and oranges, sometimes browns. The world boss is Pyramid Gan:G, a giant pyramid with a body and rocket arms that uses browns as its main colors, with a gritty texture that gives it the sense of being made out of stone. It’s meant to look imponent and scary, so it has been given a defiant, almost aggressive look to its eyes and face expressions.
+
+[Enemy sprites(?)][Pyramid Gan:G fight screenshot]
+
+Slammin’ Sea:
+
+In this case, we’re surrounded by water in a deep ocean, an underwater kingdom. The whole screen has a wavy filter that helps with the illusion of it being affected by underwater currents and the scenery is filled with algae/corals as props for hard blocks, as well as soda cans acting as soft blocks. The borders for this area are dark blue rocks, simulating the lack of sunlight that a submarine environment is known to have. 
+
+Colors used are mainly cold tones, blues and greens with the only exception of the red from the soft blocks that are meant to catch our attention.
+
+[Level screenshot, 3-1]
+
+As enemies we find a variety of fish such as Crab, Kuragedaru (an electric jellyfish), Starfish, Clownfish or Fish (a grey moonfish); and submarine robots, like Submarine (an orange submarine-like robot) and Robot Fish (a blue, bubble spitting robot). Fish are all designed to look like real life species, with bright oranges or blues, adding to the sense of being underwater. Robots are disguised with tails and fins that make them look like fish, although Submarine stands out with metallic details and a more shiny finish on its orange body. As the world boss, Bomberman faces Grub Robs, a red giant crab. Grub Ross is fully red with the exception of its eyes and fangs. Its ubiquitous spikes and enormous claws make it look dangerous and bulky. However, its second form is much smaller and fully brown instead of red, making it look much faster but less impenetrable. 
+
+[Enemy sprites(?)][Grub Robs fight screenshot]
+
+Crankin’ Castle:
+
+The Crankin’ Castle is found high in the mountains, it is full of malevolent creatures that come out at night. The general scene is not particularly dark, but it’s been provided with mossy rocks as hard blocks, wooden barrels as soft blocks, deteriorated green tiles as background and rustic wooden walls and large barrels as map borders. On the latter, one can find lurking bats, looking at whatever is happening on the scene.
+[Level screenshot, 4-1]
+Enemies here are Bat, Hop Robot (green jumping robots with two legs), Wheel Robot (green robot with a wheel), Ghost (a small ghost with a bowtie), Owl Eye (a bird with two large eyes) and Demon (a purple, winged demon with large horns). Except for the robots, all of these were designed with a wide variety of colors and shaped to look somehow sinister but still friendly, since the whole mood of the game has been provided with a friendly character. The world boss, Komori Count, is a giant brown bat with a purple tuxedo and a red handkerchief acting as a bowtie. It has a friendly look overall too. At times, it will split into four different bats that look exactly like a common Bat, mentioned before.
+
+[Enemy sprites(?)][Komori Count fight screenshot]
+
+Thrashin’ Tundra:
+
+This is a snowy frozen land. Its area is covered by white blocks of ice or snow that act as soft blocks and snowmen that act as hard blocks. The whole scene is covered in snow and ice, so the most predominant colors are cold-toned ones, such as blue and white, which do a good job at recreating a really cold environment. The background is blue-ish grey, recreating an icy surface, and the borders are mountains covered by snow and penguins, watching the scene.
+
+[5-1 Screenshot]
+
+Enemies found here are mainly creatures which follow the color palette of the tundra: Blue (a blue tentacled creature that divides into 4 smaller ones), Blob (a yellow balloon-shaped creature that cries constantly), Skater (a tall rabbit that skates on ice), Bandit (a disguised creature with a hat and a trench coat), Fire Turret (an orange robot that shoots fire), Bird Robot (a robot that resembles a bird) and Helibot (a flying green robot). Some of these are not specifically designed to be in a snowy biome, for example, Robot Bird, which also appears in the Final Area, or Helibot and Fire Turret, which could very well appear in any other level (even though they do not). Queen Oyobee is the boss in this world. She looks like a girl with big eyes, a pink skin, deep blue and red dress as well as a sky blue hair and golden crown and staff. She uses ice spells, which are ice shards in a starry shape in a white and blue color. Her design makes her look cold and distant, and her dress represents her importance as a “queen”. 
+
+[Enemy sprites(?)][Queen Oyobee fight screenshot]
+
+Final Area:
+
+Finally, we arrive at the Final Area, Bagura’s lair. This is an artificial comet, a space facility where ubiquitous robots patrol the area. These stages are filled by wooden boxes as soft blocks, metallic gears as hard blocks, khaki-coloured steam traps and metal fences and security doors as map borders, together with a wooden khaki background.
+
+[6-1 Screenshot]
+
+Enemies here are all robots of different types. We see again Bird Robot, in a red model instead of the blue one in Thrashin’ Thundra; Droid, a mainly yellow robot that walks on two legs; Hover Robot, very similar to Mover from the Jammin’ Jungle, but these can fly and are coloured blue and white instead and Crusher, a large blue robot with a menacing face and two long arms that end in what look like red boxing gloves. 
+
+[Enemy sprites]
+
+The game’s final boss is Bagura, which has three forms. In his first one, he has white eyelashes and beard, he wears blue clothes and a red robe. He makes use of four small robots that spin all around him to attack and defend himself. His second form is a red dragon mecha with golden decorations, claws and feet. While in this form, Bagura is hiding inside a glass capsule on top of the dragon’s head, acting as it’s “brain”. It breathes fire through its mouth and shoots shock beams through its arms. When the dragon mecha is destroyed, Bagura comes out and enters its final form, in which he loses his red robe and now throws bombs like Bomberman’s ones.
+
+[Bagura battle Screenshot]
 
 
 # Sprites
