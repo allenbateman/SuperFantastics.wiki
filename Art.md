@@ -22,7 +22,7 @@
 | Name | Sprite |
 |:---:|:---:|
 
-## Buildings
+## Structures
 
 ## Boss
 
