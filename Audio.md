@@ -8,7 +8,6 @@ Also we added each sound effect named according when its palyed (ex BombExplosio
 | Music | Screen When Played |
 | :---: | :---: |
 |[Opening Theme]( https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/Soundtracks/01%20-%20Opening%20Theme.mp3) |   <img src="https://user-images.githubusercontent.com/57528826/110207543-704fe880-7e84-11eb-8274-aec3b894b928.png" width=100% height = 1%>    |
-
 |[Title Theme](https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/Soundtracks/02%20-%20Title%20Theme.mp3) | <img src="https://user-images.githubusercontent.com/57528826/110209636-c83f1d00-7e8d-11eb-938d-4ec72db2fc74.png" width=50% height = 50%> |
 
 
