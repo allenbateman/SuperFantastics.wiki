@@ -62,7 +62,7 @@ click [here](https://github.com/allenbateman/SuperFantastics/tree/main/MegaBombe
 
 - [Upgrade Acquired](https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/SFX/Common/21%20-%20Upgrade%20acquired.wav)
 
-- [Bomberman Jump] (https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/SFX/Common/25%20-%20Bomberman%20jump.wav)
+- [Bomberman Jump](https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/SFX/Common/25%20-%20Bomberman%20jump.wav)
 
 - [Louie After Gadering A Piece](https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/SFX/Common/28%20-%20Kangaroo%20after%20gathering%20a%20piece.wav)
 
@@ -74,9 +74,19 @@ click [here](https://github.com/allenbateman/SuperFantastics/tree/main/MegaBombe
 
 ### Game Intro
 
+- [Meteorite Fragments Appear](https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/SFX/Game%20Intro/22%20-%20(Game%20Intro)%20Meteorite%20fragments%20appear.wav)
+
+- [Meteorite Appears](https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/SFX/Game%20Intro/91%20-%20(Game%20Intro)%20Meteorite%20appears.wav)
+
+- [Meteorite Fragments Shoot](https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/SFX/Game%20Intro/93%20-%20(Game%20Intro)%20Meteorite%20fragments%20shoot.wav)
 
 
-### Area 1
+
+### 1-X????
+
+- [Monkey Crashes Against Wall](https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/SFX/1-X/63%20-%20(1st%20boss)%20monkey%20crashes%20against%20a%20wall.wav)
+
+- [Bannana Dies / Monkey Dies](https://github.com/allenbateman/SuperFantastics/blob/main/MegaBomberman/MegaBomberman/Resources/Audio/SFX/1-X/94%20-%20(1st%20Boss)%20Banana%20dies%20_%20monkey%20dies.wav)
 
 
 
