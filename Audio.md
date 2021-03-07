@@ -5,13 +5,13 @@ Also we added each sound effect named according when its palyed (ex BombExplosio
 
 ## Content
 
-- <a href = "Soundtrack"> Soundtracks</a>
+- <a href = "#Soundtrack"> Soundtracks</a>
 
    
 
 
 
-##  <a id = "Soundtrack"> Soundtracks </a>
+##  <a id = "#Soundtrack"> Soundtracks </a>
 
 click [here](https://github.com/allenbateman/SuperFantastics/tree/main/MegaBomberman/MegaBomberman/Resources/Audio/Soundtracks) to see the full soundtrack folder
 
