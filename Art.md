@@ -4,6 +4,25 @@
 
 - [Sprites](#sprites)
 
+  - [Bomberman](bomberman)
+
+  - [Enemies](#enemies)
+
+  - [Items](#items)
+
+  - [Structures](#structures)
+
+  - [Boss](#boss)
+
+- [Level art](#level-art)
+
+  - [Stage 1 level 1](#stage-1-level-1)
+
+  - [Stage 1 level 2](#stage-1-level-2)
+
+  - [Stage 1 level 3](#stage-1-level-3)
+
+  - [Stage 1 Boss](#stage-1-boss)
 
 # Mood analysis
 
