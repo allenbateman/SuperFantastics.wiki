@@ -5,5 +5,4 @@
 [User Interface](https://github.com/allenbateman/SuperFantastics/wiki/3.-UI)<br>
 [Art](https://github.com/allenbateman/SuperFantastics/wiki/4.-Art)<br>
 [Audio](https://github.com/allenbateman/SuperFantastics/wiki/5.-Audio)<br>
-[External Links](https://github.com/allenbateman/SuperFantastics/wiki/6.-
-External-Links)
+[External Links](https://github.com/allenbateman/SuperFantastics/wiki/6.-External-Links)
