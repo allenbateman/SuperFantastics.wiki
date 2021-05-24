@@ -27,7 +27,7 @@ Management: **Marc Alcázar** - [marcspoon07](https://github.com/marcspoon07)
 ## Index
 [1. General Analysis](https://github.com/allenbateman/SuperFantastics/wiki/General-Analysis)
 
-[2. Design](https://github.com/allenbateman/SuperFantastics/wiki/Design)
+[2. Design](https://github.com/allenbateman/SuperFantastics/wiki/2.-Design)
 
 [3. UI](https://github.com/allenbateman/SuperFantastics/wiki/UI)
 
