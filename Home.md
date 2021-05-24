@@ -29,10 +29,10 @@ Management: **Marc Alcázar** - [marcspoon07](https://github.com/marcspoon07)
 
 [2. Design](https://github.com/allenbateman/SuperFantastics/wiki/2.-Design)
 
-[3. UI](https://github.com/allenbateman/SuperFantastics/wiki/UI)
+[3. UI](https://github.com/allenbateman/SuperFantastics/wiki/3.-UI)
 
-[4. Audio](https://github.com/allenbateman/SuperFantastics/wiki/Audio)
+[4. Audio](https://github.com/allenbateman/SuperFantastics/wiki/4.-Audio)
 
-[5. Art](https://github.com/allenbateman/SuperFantastics/wiki/Art)
+[5. Art](https://github.com/allenbateman/SuperFantastics/wiki/5.-Art)
 
-[6. External Links](https://github.com/allenbateman/SuperFantastics/wiki/External-Links)
+[6. External Links](https://github.com/allenbateman/SuperFantastics/wiki/6.-External-Links)
